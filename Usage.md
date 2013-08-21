@@ -38,7 +38,8 @@ To call the direct PHP function, simply use:
 
 Again, replacing menuname with your menu's name.
 
+## Example output
 ![custom_menu_7](https://f.cloud.github.com/assets/4363863/1004567/2912c4de-0aa5-11e3-8c5f-9a7c9f5eb1a5.png)
 
 ## Note
-If you call the PHP function, it is best to wrap it in <ul> tags so that the nested lists display correctly (this is done automatically for the page placeholders).
+If you call the PHP function, it is best to wrap it in ``<ul>`` tags so that the nested lists display correctly (this is done automatically for the page placeholders).
