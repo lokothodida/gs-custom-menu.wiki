@@ -29,8 +29,8 @@ Replacing menuname with your menu's name.
 
 ## With PHP code
 To call the direct PHP function, simply use:
-```haxes
-<?php get_custom_menu('menuname'); ?>
+```php
+get_custom_menu('menuname');
 ```
 
 Again, replacing menuname with your menu's name.
